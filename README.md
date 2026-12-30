@@ -40,7 +40,7 @@ Pass `--source` to append readings from a JSON endpoint:
 go run . --source http://127.0.0.1:8080/readings
 ```
 
-The endpoint returns a JSON object with a `readings` array. Each item has a `celsius` number.
+The endpoint returns a JSON object with a `readings` array. Each item has a `celsius` number; extra fields are ignored.
 
 Remote values are appended after the generated table. They are not deduplicated. The client times out after 5 seconds and reads at most 1 MiB.
 
